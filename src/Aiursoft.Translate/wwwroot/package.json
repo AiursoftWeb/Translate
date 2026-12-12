@@ -5,8 +5,8 @@
   "author": "Anduin Xue",
   "license": "MIT",
   "dependencies": {
-    "@aiursoft/uistack": "^2.0.46",
-    "@fontsource/cascadia-code": "^5.3.0",
+    "@aiursoft/uistack": "^2.0.47",
+    "@fontsource/cascadia-code": "^5.3.1",
     "dropify": "^0.2.2"
   },
   "keep": {
