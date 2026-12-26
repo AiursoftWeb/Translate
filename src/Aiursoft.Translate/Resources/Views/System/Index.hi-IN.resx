@@ -1,27 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=".NET Version" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=".NET Version" xml:space="preserve">
     <value>.NET संस्करण</value>
   </data>
-  <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
+  <data name="An overview of the application's server environment, process, and current request context." xml:space="preserve">
     <value>एप्लिकेशन के सर्वर वातावरण, प्रक्रिया, और वर्तमान अनुरोध संदर्भ का एक अवलोकन।</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>क्या आप वाकई एप्लिकेशन को पुनरारंभ करना चाहते हैं? यह क्रिया अपरिवर्तनीय है और सभी सक्रिय कनेक्शनों को समाप्त कर देगी।</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>सीपीयू वास्तुकला</value>
+    <value>सीपीयू आर्किटेक्चर</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>सीपीयू कोर</value>
@@ -43,7 +42,7 @@
     <value>एप्लिकेशन पुनरारंभ की पुष्टि करें</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>सृजित</value>
+    <value>बनाया गया</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>खतरा क्षेत्र</value>
@@ -61,7 +60,7 @@
     <value>डॉकर कंटेनर</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>वातावरण</value>
+    <value>पर्यावरण</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>जीसी मेमोरी</value>
@@ -70,7 +69,7 @@
     <value>जीसी मोड</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>हैंडल काउंट</value>
+    <value>हैंडल गिनती</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>शीर्षक</value>
@@ -94,7 +93,7 @@
     <value>विधि</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>प्रवासन</value>
+    <value>माइग्रेशन</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>पथ</value>
@@ -106,7 +105,7 @@
     <value>प्रक्रिया वास्तुकला</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>संपत्ति</value>
+    <value>गुण</value>
   </data>
   <data name="Protocol" xml:space="preserve">
     <value>प्रोटोकॉल</value>
@@ -163,7 +162,7 @@
     <value>यह एप्लिकेशन को सुरुचिपूर्ण ढंग से बंद कर देगा। अपेक्षा है कि एक प्रक्रिया प्रबंधक इसे पुनः आरंभ करेगा।</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>थ्रेड की संख्या</value>
+    <value>थ्रेड काउंट</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>अपटाइम</value>
@@ -180,5 +179,4 @@
   <data name="Yes, Restart Now" xml:space="preserve">
     <value>हाँ, अब पुनरारंभ करें</value>
   </data>
-
 </root>

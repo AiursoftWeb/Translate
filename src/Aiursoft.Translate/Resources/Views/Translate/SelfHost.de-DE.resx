@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,7 +18,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="About Translate" xml:space="preserve">
-    <value>Über Übersetzen</value>
+    <value>Über Translate</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
     <value>Erstellen Sie immer einen persönlichen Fork, bevor Sie PRs einreichen.</value>
@@ -126,8 +125,8 @@
   <data name="Visit http://localhost:5000." xml:space="preserve">
     <value>Besuchen Sie http://localhost:5000.</value>
   </data>
-  <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>Wir freuen uns über Ihr Feedback! Sie können Vorschläge oder Feature-Anfragen über das Issue-Tracker einreichen.</value>
+  <data name="We're interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
+    <value>Wir freuen uns über Ihr Feedback! Sie können Vorschläge oder Feature-Anfragen über den Issue-Tracker einreichen.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>und das Standardpasswort lautet:</value>
