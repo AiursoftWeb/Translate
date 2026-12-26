@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,7 +18,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="About Translate" xml:space="preserve">
-    <value>關於翻譯</value>
+    <value>關於 Translate</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
     <value>提交 PR 前，請務必先建立個人分叉。</value>
@@ -82,7 +81,7 @@
     <value>連接埠</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
-    <value>prerequisite</value>
+    <value>前置條件</value>
   </data>
   <data name="Press `F5` to run the app." xml:space="preserve">
     <value>按 `F5` 以執行應用程式。</value>
@@ -126,7 +125,7 @@
   <data name="Visit http://localhost:5000." xml:space="preserve">
     <value>瀏覽 http://localhost:5000。</value>
   </data>
-  <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
+  <data name="We're interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
     <value>我們重視您的反饋！您可以通過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
